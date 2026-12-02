@@ -2,7 +2,7 @@
 Sistema que ajuda a ler e entender o conteúdo do portal de legislação municipal usando IA generativa.
 
 <p align="center">
-  <img src="./lei-facil-extension/public/leiaFacil.jpeg" alt="Capa do Projeto" width="400"/>
+  <img src="./lei-facil-extension/public/leiaFacil.jpeg" alt="Capa do Projeto"/>
 </p>
 
 
